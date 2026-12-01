@@ -1,0 +1,10 @@
+{
+  "name": "cj-pet-autolister",
+  "version": "1.0.0",
+  "description": "Standalone script to scrape top US CJ pet products and generate TikTok Shop/Shopify listing CSVs",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
